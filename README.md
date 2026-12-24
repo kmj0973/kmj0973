@@ -27,7 +27,6 @@
 | [Cropy](https://github.com/hs-cropy/Cropy) | AI 농작물 병해충 진단 PWA · 5인 산학협력 | 카메라 촬영 화면, 음성 안내, 디자인 시스템, 자동 배포 (커밋 팀 2위) |
 | [Trip Truth](https://github.com/kmj0973/trip-truth) | 익명 설문 기반 AI 그룹 여행 플래너 · 부기톤 | 초기 세팅부터 배포까지, AI 분석 중복 요청을 그룹당 1회로 고정 |
 | [나다움](https://github.com/kmj0973/nadaum) | 서울 운동시설 검색과 AI 운동 코치 · 1인 | 1년 넘게 운영, 배포 1년 뒤 인증 구조 점검과 보안 수정 |
-| [devTime](https://github.com/kmj0973/devTime) | 개발 공부 시간 타이머 · 1인 | 토큰 재발급 중복 방지, 자정을 넘긴 기록의 날짜별 분리 |
 
 ## 📫 Contact
 

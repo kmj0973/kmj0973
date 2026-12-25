@@ -10,13 +10,13 @@
 
 <br/>
 
-### `> about`
+## About
 
 - 🎓 한성대학교 컴퓨터공학부 졸업 예정
 - 💼 제머나이소프트 프론트엔드 현장실습 (2026.11 ~ 2026.12)
 - 🦁 멋쟁이사자처럼 대학 14기 · 엘리스 SW 부트캠프 수료 (2023)
 
-### `> stack`
+## Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
@@ -31,18 +31,16 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
 </p>
 
-### `> github stats`
+## Activity
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=kmj0973&show_icons=true&theme=github_dark&hide=stars&card_width=420" height="170" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kmj0973&layout=compact&theme=github_dark&langs_count=6&card_width=320" height="170" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kmj0973&show_icons=true&theme=github_dark&hide=stars&card_width=420" height="150" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kmj0973&layout=compact&theme=github_dark&langs_count=6&card_width=320" height="150" alt="Top languages" />
 </p>
 
-### `> problem solving`
+<a href="https://solved.ac/kmj0973"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=kmj0973" alt="solved.ac kmj0973" height="130" /></a>
 
-<a href="https://solved.ac/kmj0973"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=kmj0973" alt="solved.ac kmj0973" /></a>
-
-### `> projects`
+## Projects
 
 | 프로젝트 | 한 줄 소개 | 내가 한 일 |
 | :-- | :-- | :-- |
@@ -54,7 +52,7 @@
 
 <sub>🔒 비공개 저장소</sub>
 
-### `> contact`
+## Contact
 
 <a href="mailto:a22950973@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 

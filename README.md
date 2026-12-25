@@ -31,6 +31,13 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
 </p>
 
+### `> github stats`
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=kmj0973&show_icons=true&theme=github_dark&hide=stars&card_width=420" height="170" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kmj0973&layout=compact&theme=github_dark&langs_count=6&card_width=320" height="170" alt="Top languages" />
+</p>
+
 ### `> problem solving`
 
 <a href="https://solved.ac/kmj0973"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=kmj0973" alt="solved.ac kmj0973" /></a>

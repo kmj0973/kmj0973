@@ -47,7 +47,7 @@
 | [**Allway**](https://github.com/kmj0973/Allway_CenterHackathon) | 시술 후 회복 케어 웹앱 · 해커톤 | 초기 로드 JS **-66%**, LCP **6.9초 → 4.6초** |
 | **MUSE** 🔒 | AI 콘텐츠 정보 추천 내부 도구 · 현장실습 | 초기 세팅, 공용 컴포넌트, 주요 화면 대부분 |
 | [**Cropy**](https://github.com/hs-cropy/Cropy) | AI 농작물 병해충 진단 PWA · 5인 | 카메라 촬영, 음성 안내, 자동 배포 |
-| [**나다움**](https://github.com/kmj0973/nadaum) | 운동시설 검색과 AI 운동 코치 · 1인 | 1년 넘게 운영하며 인증·보안 개선 |
+| [**나다움**](https://github.com/kmj0973/nadaum) | 운동시설 검색과 AI 운동 코치 · 1인 | 배포 1년 뒤 다시 점검해 인증·보안 개선 |
 | **Exitplain** 🔒 | AI 페르소나 UX 점검 서비스 · 6인 | 실행·리포트·대시보드, 머지 PR **48개** |
 
 <sub>🔒 비공개 저장소</sub>

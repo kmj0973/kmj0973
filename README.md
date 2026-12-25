@@ -31,6 +31,10 @@
   <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
 </p>
 
+### `> problem solving`
+
+<a href="https://solved.ac/kmj0973"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=kmj0973" alt="solved.ac kmj0973" /></a>
+
 ### `> projects`
 
 | 프로젝트 | 한 줄 소개 | 내가 한 일 |

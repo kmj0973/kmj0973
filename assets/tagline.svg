@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120" font-family="Pretendard,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+<style>
+.t{fill:#57606A;font-weight:600}
+.k{fill:#0969DA;font-weight:800}
+@media (prefers-color-scheme: dark){.t{fill:#C9D1D9}.k{fill:#58A6FF}}
+text{opacity:0;animation:f .8s ease-out forwards}
+.b{animation-delay:.35s}
+@keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+<text x="500" y="48" text-anchor="middle" font-size="27"><tspan class="t">작업 전에 </tspan><tspan class="k">기준 수치</tspan><tspan class="t">부터 재고, </tspan><tspan class="k">로딩·에러·빈 화면</tspan><tspan class="t">처럼</tspan></text>
+<text class="b" x="500" y="94" text-anchor="middle" font-size="27"><tspan class="k">사용자가 멈추는 순간</tspan><tspan class="t">까지 빠뜨리지 않고 설계합니다.</tspan></text>
+</svg>
